@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>produtos</title>
+    <link rel="stylesheet" href="produtos.css">
+</head>
+<body>
+    <header>
+        <ul>
+            <li><img src="meu-logotipo.jpeg" alt="Logotipo Damas Graffshop"></li>
+            <li><a href="index.html"> Início</a></li>
+            <li><a href="produtos.html">Produtos </a></li>
+            <li><a href="quem-somos.html"> Quem Somos</a></li>
+            <li><a href="contatato.html">Contato </a></li>
+            <li><input type="text" placeholder="Buscar..."></li>
+            <li><a href="cadastro.html"> <img src="usuario.png" alt="Perfil do Usuário"> </a></li>
+            <li><a href="carrinho.html"> <img src="carrinho.jpg" alt="Carrinho de Compras" class="img-carrinho-ajuste"> </a></li>
+        </ul>
+    </header>
+    <section class="banner-produtos">
+        <h1>Nossos Produtos</h1>
+        <p>Explore nosso catálogo completo de produtos para graffiti e street art</p>
+    </section>
+    <main class="container-vitrine">
+
+        <header class="barra-ferramentas">
+            <div class="bloco-filtros">
+                <span class="titulo-filtro">
+    
+                    <span class="icone-filtro"></span> Categoria
+                </span>
+                <div class="lista-tags">
+                    <button class="tag ativo">Todos</button>
+                    <button class="tag">Tintas</button>
+                    <button class="tag">Marcadores</button>
+                    <button class="tag">Acessórios</button>
+                    <button class="tag">Proteção</button>
+                    <button class="tag">Kits</button>
+                    <button class="tag">Livros</button>
+                </div>
+            </div>
+            
+            <div class="bloco-ordenacao">
+                <label for="ordenar">Ordenar por</label>
+                <select id="ordenar">
+                    <option>Destaques</option>
+                </select>
+            </div>
+        </header>
+    
+      
+        <p class="contador-produtos">Mostrando 12 produtos</p>
+    
+       
+        <section class="lista-produtos">
+            
+            <article class="card-produto">
+                <div class="container-imagem">
+                    <img src="colorgin.jpg" alt="Spray colorgin 400ml - Preto">
+                    <span class="badge-desconto">-25%</span>
+                </div>
+                <div class="infos-produto">
+                    <span class="categoria-produto">Tintas</span>
+                    <h3 class="nome-produto">Spray colorgin 400ml - Preto</h3>
+                    <div class="precos">
+                        <span class="preco-antigo">R$ 39,90</span>
+                        <span class="preco-atual">R$ 29,90</span>
+                    </div>
+                    <span class="status-estoque">Em estoque</span>
+                </div>
+            </article>
+    
+         
+            <article class="card-produto">
+                <div class="container-imagem">
+                    <img src="caps.jpg" alt="Kit 6 Caps Sortidos">
+                </div>
+                <div class="infos-produto">
+                    <span class="categoria-produto">Acessórios</span>
+                    <h3 class="nome-produto laranja">Kit 6 Caps Sortidos</h3>
+                    <div class="precos">
+                        <span class="preco-atual">R$ 24,90</span>
+                    </div>
+                    <span class="status-estoque">Em estoque</span>
+                </div>
+            </article>
+    
+            <article class="card-produto">
+                <div class="container-imagem">
+                    <img src="caneta_posca_5m_uniball_157_1_20220602173325.webp" alt="Marcador Posca PC-5M">
+                </div>
+                <div class="infos-produto">
+                    <span class="categoria-produto">Marcadores</span>
+                    <h3 class="nome-produto">Marcador Posca PC-5M</h3>
+                    <div class="precos">
+                        <span class="preco-atual">R$ 18,50</span>
+                    </div>
+                    <span class="status-estoque">Em estoque</span>
+                </div>
+            </article>
+    
+     
+            <article class="card-produto">
+                <div class="container-imagem">
+                    <img src="colorgin-vermelha.jpg" alt="Spray Montana 400ml - Vermelho">
+                </div>
+                <div class="infos-produto">
+                    <span class="categoria-produto">Tintas</span>
+                    <h3 class="nome-produto">Spray Montana 400ml - Vermelho</h3>
+                    <div class="precos">
+                        <span class="preco-atual">R$ 29,90</span>
+                    </div>
+                    <span class="status-estoque">Em estoque</span>
+                </div>
+            </article>
+    
+        
+        <article class="card-produto">
+            <div class="imagem-container">
+                <img src="luvas.jpg" alt="Luvas de Proteção Nitrílica">
+            </div>
+            <div class="info-produto">
+                <span class="categoria">Proteção</span>
+                <h2 class="nome-produto">Luvas de Proteção Nitrílica</h2>
+                <div class="precos">
+                    <span class="preco-atual">R$ 12,90</span>
+                </div>
+                <span class="status-estoque">Em estoque</span>
+            </div>
+        </article>
+    
+      
+        <article class="card-produto">
+            <div class="imagem-container">
+                <span class="tag-desconto">-25%</span>
+                <img src="colorgin-azul.jpg" alt="Spray Montana 400ml - Azul">
+            </div>
+            <div class="info-produto">
+                <span class="categoria">Tintas</span>
+                <h2 class="nome-produto">Spray Montana 400ml - Azul</h2>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 39,90</span>
+                    <span class="preco-promocao">R$ 29,90</span>
+                </div>
+                <span class="status-estoque">Em estoque</span>
+            </div>
+        </article>
+    
+       
+        <article class="card-produto">
+            <div class="imagem-container">
+                <img src="mascara.jpg" alt="Máscara Respiratória PFF2">
+            </div>
+            <div class="info-produto">
+                <span class="categoria">Proteção</span>
+                <h2 class="nome-produto">Máscara Respiratória PFF2</h2>
+                <div class="precos">
+                    <span class="preco-atual">R$ 15,90</span>
+                </div>
+                <span class="status-estoque">Em estoque</span>
+            </div>
+        </article>
+    
+       
+        <article class="card-produto">
+            <div class="imagem-container">
+                <img src="urban.jpg" alt="Mochila Urban Artist">
+            </div>
+            <div class="info-produto">
+                <span class="categoria">Acessórios</span>
+                <h2 class="nome-produto">Mochila Urban Artist</h2>
+                <div class="precos">
+                    <span class="preco-atual">R$ 89,90</span>
+                </div>
+                <span class="status-estoque">Em estoque</span>
+            </div>
+        </article>
+    </main>
+    <footer>
+        <div class="footer-column logo-section">
+          <img src="meu-logotipo.jpeg" alt="DAMAS! GRAFFSHOP Logo" class="footer-logo">
+          <p>Sua loja de graffiti e street art com os melhores produtos.</p>
+        </div>
+  
+        <div class="footer-column">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="contatato.html">Contato</a></li>
+          </ul>
+        </div>
+  
+        <div class="footer-column">
+          <h3>Conta</h3>
+          <ul>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="#">Meus Pedidos</a></li>
+          </ul>
+        </div>
+      
+        <div class="footer-column">
+          <h3>Contato</h3>
+          <ul>
+            <li>contato@damasgraffshop.com</li>
+            <li>(31) 99999-9999</li>
+            <li>Minas Gerais, BH</li>
+          </ul>
+        </div>
+      
+        
+        <div class="footer-bottom">
+          <p>&copy; 2026 DAMAS! GRAFFSHOP. Todos os direitos reservados.</p>
+        </div>
+      </footer>
+    
+</body>
+</html>

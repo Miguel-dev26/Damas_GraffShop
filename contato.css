@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none; 
+    text-decoration: none;
+}
+a{
+  color: #000000;
+}
+header {
+    padding: 0px 24px;
+    height: 75px;
+    width: 100%;
+    background-color: #ffffff; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+header ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    width: 100%;
+    height: 100%;
+}
+header ul li img {
+    height: 40px; 
+    width: auto;
+    object-fit: contain;
+}
+.img-carrinho-ajuste{
+    padding-right: 35px;
+    height: 73px;
+}
+header ul li input {
+    padding: 6px 12px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+}
+.banner-contato {
+    background-color: #e67e00; 
+    width: 100%;
+    min-height: 160px; 
+    padding: 40px 20px;
+    display: grid;
+    place-items: center;
+}
+.conteudo-banner {
+    display: grid;
+    grid-template-columns: 1fr; 
+    row-gap: 12px;
+    text-align: center;
+}
+.conteudo-banner h1 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+.conteudo-banner p {
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: normal;
+    margin: 0;
+}
+/* Base de Cores e Tipografia */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+}
+
+/* Container de Layout Principal (Garante o alinhamento das duas colunas da imagem) */
+.pagina-contato {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    
+    /* Grid Principal: Divide a tela em duas colunas assimétricas */
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* Estilo padrão para os Cards Brancos */
+.card-contato {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.card-contato h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* GRID DO FORMULÁRIO (Inputs dispostos lado a lado) */
+.grid-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas iguais para os inputs */
+    gap: 20px;
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+}
+
+/* Faz o campo de Mensagem e o Botão ocuparem as duas colunas inteiras */
+.campo-cheio, .btn-enviar {
+    grid-column: span 2;
+}
+
+/* Estilização dos Inputs e Labels */
+.campo label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+}
+
+.campo input, .campo select, .campo-cheio textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    outline: none;
+    color: #444;
+}
+
+.campo input::placeholder, .campo-cheio textarea::placeholder {
+    color: #b0b0b0;
+}
+
+.campo select {
+    cursor: pointer;
+    appearance: none; /* Remove seta padrão para estilizar depois se quiser */
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='24' viewBox='0 0 24 24' width='24' xmlns='http://w3.org'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+}
+
+.campo-cheio textarea {
+    height: 150px;
+    resize: none;
+}
+
+/* Botão Laranja */
+.btn-enviar {
+    background-color: #e67e00; /* Identidade do seu framework */
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: #cd7000;
+}
+
+/* COLUNA DA DIREITA (Organização Vertical dos blocos menores) */
+.coluna-informacoes {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 25px;
+    align-content: start;
+}
+
+/* Organização interna dos itens de informação (Ícone + Texto) */
+.bloco-dados {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+}
+
+.item-info {
+    display: grid;
+    grid-template-columns: auto 1fr; /* Alinha o quadrado do ícone com o texto ao lado */
+    gap: 15px;
+    align-items: start;
+}
+
+/* Quadrado Laranja Claro dos Ícones */
+.quadrado-icone {
+    background-color: #fff6eb;
+    color: #e67e00;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    display: grid;
+    place-items: center; /* Centraliza o emoji/ícone */
+    font-size: 18px;
+}
+
+.texto-info h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #111;
+}
+
+.texto-info p {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* Card Laranja de Horários */
+.card-horario {
+    background-color: #e67e00;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(230, 126, 0, 0.15);
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+}
+
+.card-horario h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.card-horario p {
+    font-size: 13px;
+    opacity: 0.95;
+    margin: 0;
+}
+
+footer {
+    width: 100%;
+    height: 348px;
+    padding: 48px 24px; 
+    background-color: #0F172A;
+    color: gray;
+    display: grid;
+    grid-template-columns: repeat(4, max-content); 
+    gap: 20px 100px;
+    justify-content: center; 
+}
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    }
+    
+    .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+    
+    .footer-column li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    }
+    
+    .footer-column a {
+    color: inherit;
+    text-decoration: none;
+    }
+    .footer-column a:hover {
+    color: #ffffff;
+    }
+    .footer-logo {
+        max-width: 150px;
+        height: auto;
+        display: block;
+        margin-bottom: 15px;
+      }
+    .logo-section p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    }
+    .footer-bottom {
+    grid-column: 1 / -1; 
+    border-top: 1px solid #1a202c;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 20px;
+    }
